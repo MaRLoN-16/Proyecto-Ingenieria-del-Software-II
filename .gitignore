@@ -1,0 +1,16 @@
+# Eclipse
+.metadata/
+bin/
+*.class
+.recommenders/
+RemoteSystemsTempFiles/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
